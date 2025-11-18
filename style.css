@@ -1,0 +1,28 @@
+body{
+    background-color: palevioletred;
+    font-family: 'Times New Roman', Times, serif;
+}
+header{
+    background-color:green;
+    text-align: center;
+    padding: 12px;
+}
+table{
+    border: solid black;
+    border-collapse: collapse;
+    border-radius: 4px;
+}
+th,td{
+    border: solid black;
+    text-align: center;
+}
+li{
+    color: green;
+}
+link{
+    color: brown;
+}
+footer{
+    text-align: center;
+    color: grey;
+}
